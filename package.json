@@ -1,0 +1,13 @@
+{
+  "name": "rental-food-server",
+  "private": true,
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "seed": "node --env-file-if-exists=.env scripts/seed-demo.js",
+    "create-tenant": "node --env-file-if-exists=.env scripts/create-tenant.js",
+    "test": "node --env-file-if-exists=.env --test"
+  },
+  "dependencies": { "express": "^5.1.0", "mongodb": "^6.10.0" }
+}
